@@ -1,6 +1,6 @@
 export const site = {
-  name: 'OpenJarvis',
-  tagline: 'Personal AI, On Personal Devices',
+  name: 'Jarvis',
+  tagline: 'Nithin',
   subhead: 'Build personal AI that runs on your hardware. Cloud APIs are optional.',
   links: {
     github: 'https://github.com/open-jarvis/OpenJarvis',
@@ -11,5 +11,5 @@ export const site = {
     ipw: 'https://www.intelligence-per-watt.ai/',
   },
   install: 'curl -fsSL open-jarvis.github.io/OpenJarvis/install.sh | bash',
-  footerNote: 'Local-first by default · A Stanford research project · Apache-2.0',
+  footerNote: 'Local-first by default · © 2026 Nithin · Apache-2.0',
 } as const;
